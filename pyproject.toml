@@ -1,0 +1,20 @@
+[project]
+name = "mnist-maker"
+version = "0.1.0"
+description = "UI-инструмент для разметки изображений в формат MNIST (28x28 grayscale)."
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pillow",
+    "tkinterdnd2",
+]
+
+[project.scripts]
+mnist-maker = "mnist_maker:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["mnist_maker"]
